@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrial Automation & Inverter Service</title>
+<meta name="description" content="Service inverter, VFD, PLC, HMI dan panel kontrol industri.">
+<link rel="icon" id="favicon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top"><div class="wrap top-in" id="topbar"></div></div>
+<header class="hdr" id="top">
+  <div class="wrap hdr-in">
+    <a href="#home" class="brand" id="brand"></a>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav id="nav" aria-label="Menu utama">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      <a class="btn btn-sm" id="navWa" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-bg" id="heroBg"></div>
+  <div class="wrap hero-in">
+    <div class="hero-txt"><p class="kicker" id="heroKicker"></p><h1 id="heroTitle"></h1><h2 id="heroSub"></h2><p id="heroDesc"></p>
+      <div class="cta"><a class="btn" id="heroWa" target="_blank" rel="noopener"></a><a class="btn btn-ghost" href="#services" id="heroSvc"></a></div></div>
+    <aside class="plate" aria-label="Ringkasan layanan"><div class="plate-h"><span id="plateTitle"></span><span class="screws" aria-hidden="true"></span></div><dl id="plateList"></dl><figure><img id="heroImg" alt=""><figcaption id="heroBadge"></figcaption></figure></aside>
+  </div></section>
+<section class="brands"><div class="wrap brands-in"><p id="brandsTitle"></p><div class="brand-row" id="brandRow"></div></div></section>
+<section class="sec" id="about"><div class="wrap about">
+  <div class="about-img"><img id="aboutImg1" alt=""><img id="aboutImg2" alt=""></div>
+  <div class="about-t"><h2 class="h" id="aboutTitle"></h2><h3 id="aboutName"></h3><p id="aboutDesc"></p><p id="aboutHist"></p>
+    <div class="vm"><div><h4>Visi</h4><p id="aboutVision"></p></div><div><h4>Misi</h4><ul id="aboutMission"></ul></div></div></div></div></section>
+<section class="stats"><div class="wrap" id="statGrid"></div></section>
+<section class="sec alt" id="services"><div class="wrap split"><div class="side"><h2 class="h">Our Services</h2><p id="svcLead"></p></div><div class="svc-list" id="svcGrid"></div></div></section>
+<section class="sec" id="machinery"><div class="wrap"><div class="head"><div><h2 class="h">Machinery &amp; Equipment</h2><p id="macLead"></p></div><div class="chips" id="macChips"></div></div><div class="mac-grid" id="macGrid"></div></div></section>
+<section class="sec dark" id="why"><div class="wrap split"><div class="side"><h2 class="h">Why Choose Us</h2><p>Hal yang kami jaga di setiap pekerjaan.</p></div><div class="why-list" id="whyGrid"></div></div></section>
+<section class="sec" id="gallery"><div class="wrap"><div class="head"><div><h2 class="h">Galeri Foto &amp; Video</h2><p id="galLead"></p></div><div class="chips" id="galChips"></div></div><div class="prj-grid" id="galGrid"></div></div></section>
+<section class="sec" id="faq"><div class="wrap split"><div class="side"><h2 class="h">FAQ</h2><p>Pertanyaan yang paling sering kami terima.</p></div><div id="faqList"></div></div></section>
+<section class="sec dark" id="contact"><div class="wrap contact">
+  <div><h2 class="h">Contact Us</h2><ul class="info" id="info"></ul><div class="social" id="social"></div><iframe id="map" title="Peta lokasi" loading="lazy" hidden></iframe></div>
+  <form id="form" novalidate>
+    <h3>Minta penawaran atau konsultasi</h3>
+    <label>Nama<input name="nama" required autocomplete="name"></label>
+    <label>Nama perusahaan<input name="perusahaan" autocomplete="organization"></label>
+    <div class="two"><label>Nomor telepon<input name="telp" type="tel" required autocomplete="tel"></label>
+    <label>Email<input name="email" type="email" autocomplete="email"></label></div>
+    <label>Jenis kebutuhan<select name="kebutuhan" id="needSel" required></select></label>
+    <label>Pesan<textarea name="pesan" rows="4" required></textarea></label>
+    <p class="err" id="formErr" role="alert"></p>
+    <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+    <p class="small">Formulir ini membuka WhatsApp dengan pesan yang sudah tersusun. Tidak ada email yang dikirim otomatis.</p>
+  </form></div></section>
+</main>
+<footer class="ftr"><div class="stripe" aria-hidden="true"></div><div class="wrap"><span id="copy"></span><a href="#top">Kembali ke atas</a></div></footer>
+<a class="wa-fab" id="fab" target="_blank" rel="noopener" aria-label="Chat WhatsApp">WA</a>
+<button class="totop" id="toTop" aria-label="Kembali ke atas" hidden>&#8593;</button>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true"><button class="lb-x" id="lbX" aria-label="Tutup">&times;</button><img id="lbImg" alt=""><video id="lbVid" controls playsinline hidden></video><iframe id="lbFrame" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen hidden></iframe><p id="lbCap"></p></div>
+<script>
+window.addEventListener("error",function(e){
+ var b=document.createElement("div");
+ b.style.cssText="position:fixed;z-index:999;left:0;right:0;top:0;background:#C62828;color:#fff;padding:14px 18px;font:16px/1.5 Arial,sans-serif";
+ var f=(e.filename||"").split("/").pop();
+ b.textContent="Website tidak bisa tampil karena ada kesalahan penulisan di "+(f||"file")+(e.lineno?" (baris "+e.lineno+")":"")+": "+e.message+". Periksa tanda kutip (\") dan koma (,) di sekitar baris tersebut.";
+ document.body.appendChild(b)});
+</script>
+<script src="site-config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
